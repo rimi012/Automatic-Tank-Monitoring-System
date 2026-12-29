@@ -46,8 +46,7 @@ The system monitors the water level and automatically controls the pump based on
 
 ## Dashboard Preview
 
-![Automatic Tank Monitoring Dashboard](<img width="1175" height="850" alt="Screenshot 2026-12-29 145136" src="https://github.com/user-attachments/assets/4ff2b4f3-cd8e-4b2b-b528-713e3b879123" />
-)
+![Automatic Tank Monitoring Dashboard](dashboard.png)
 
 
 <h2 align="center">Dashboard Preview</h2>
