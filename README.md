@@ -43,6 +43,21 @@ The system monitors the water level and automatically controls the pump based on
 | Pump filling rate | 3% per cycle |
 | Water reduction rate | 1% per cycle |
 
+
+## Dashboard Preview
+
+![Automatic Tank Monitoring Dashboard](<img width="1175" height="850" alt="Screenshot 2026-12-29 145136" src="https://github.com/user-attachments/assets/4ff2b4f3-cd8e-4b2b-b528-713e3b879123" />
+)
+
+
+<h2 align="center">Dashboard Preview</h2>
+
+<p align="center">
+  <img src="screenshots/dashboard.png" width="750">
+</p>
+
+
+
 ## How to Run
 
 1. Install Python 3.
