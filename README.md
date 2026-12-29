@@ -52,7 +52,7 @@ The system monitors the water level and automatically controls the pump based on
 <h2 align="center">Dashboard Preview</h2>
 
 <p align="center">
-  <img src="screenshots/dashboard.png" width="750">
+  <img src="dashboard.png" width="750">
 </p>
 
 
